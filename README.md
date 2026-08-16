@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Naji
 
-🚀 Student | Tech Explorer | Problem Solver  
+Student | Tech Explorer | Problem Solver  
 
 I like breaking things (software) and fixing them.  
 Curiouse **how things work under the hood**, not just getting them to run.
