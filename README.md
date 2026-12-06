@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Naji
+# Hi, I'm Naji
 
 Student | Tech Explorer | Problem Solver  
 
